@@ -8,7 +8,7 @@
 	* Potential Tutors Drop In.
 * **Week 3.**
 	* **Tuesday 13 October, 12:00–13:00** Careers Service: Careers Session (DBDE Level 3 Studio)
-	* **Tuesday 13 October, 14:00** Student Rankings close.
+	* **Tuesday 14 October, 14:00** Student Rankings close.
 	* **Friday, CoB** Collect staff rankings and finalising allocations.
 * **Week 4.** Projects Launch.
 * **Week 5.**

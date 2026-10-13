@@ -17,10 +17,11 @@ We look forward to seeing your Master’s Projects come to life!
 ## Change log ##
 ```json
 {
-    "Version": "3.0.1",
-    "Updated": "2026-09-28"
+    "Version": "3.0.2",
+    "Updated": "2026-10-13"
 }
 ```
+* 3.0.2: Correction of [Expression of Interest Deadline](Timetable/README.md) (14/10/2026 14:00).
 * 3.0.0: Initial Release for 2026/27.
 
 ## Acknowledgements
