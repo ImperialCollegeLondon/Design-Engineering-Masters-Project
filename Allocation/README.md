@@ -21,7 +21,7 @@ If you want to propose your own project, you can start by looking at the list of
 In case you have a project idea which involves collaboration with an external industry partner (e.g. the company where you did you Year 3 placement), the first step is to find and contact a suitable Supervisor, as they will need to agree to supervise you and submit the proposal through the portal.
 
 ### Deadline for shortlisting and ranking, and final allocation
-After the allocation portal closes, [see Timetable](../Timetable/README.md), Supervisors will be able to see which students chose their projects, and rank them in order of preference. The module leads will then run an automatic program to match Supervisors with students, attempting to maximise the number of first and second choices. If needed (i.e. if in some cases the first or second chosen project cannot be allocated), the final decision will be made in consultation with the potential Supervisor.
+After the allocation portal closes, [see Timetable](../Timetable/README.md), Supervisors will be able to see which students chose their projects, and rank them in order of preference. The module leads will then run an automatic program to match Supervisors with students, using a “Stable Marriage Algorithm” ([See video explainer](https://www.youtube.com/watch?v=Qcv1IqHWAzg)). If needed (i.e. if in some cases the first or second chosen project cannot be allocated), the final decision will be made in consultation with the potential Supervisor.
 
 ## Types of projects
 We are proud that our students work on some of the most interdisciplinary and varied types of projects within the Faculty of Engineering. But this variance makes it more difficult to specify the expected outcomes of the projects.
